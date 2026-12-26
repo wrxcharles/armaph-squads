@@ -90,8 +90,8 @@
 				<TABLE class="member_info">
 					<Tr>
 						<Th>Members</Th>
-						<Th>e-mail</Th>
-						<Th>ICQ</Th>
+						<Th>Role Designation</Th>
+						<Th>Element</Th>
 					</Tr>
 					<xsl:for-each select="/squad/member">
 					<TR>
@@ -105,12 +105,7 @@
 							<xsl:value-of select="name"/>
 						</TD>
 						<TD class="member_email">
-							<A>
-								<xsl:attribute name="href">
-									mailto:<xsl:value-of select="email"/>
-								</xsl:attribute>
-								<xsl:value-of select="email"/>
-							</A>
+							<xsl:value-of select="email"/>
 						</TD>
 						<TD class="member_icq">
 							<xsl:value-of select="icq"/>
